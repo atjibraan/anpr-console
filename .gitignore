@@ -1,0 +1,15 @@
+# never commit plate data or the encryption key
+backend/data/
+backend/models/*.pt
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.env
+backend/models/cache/
+backend/build/
+backend/dist/
+.venv/
+
+# update signing: the PRIVATE key must never leave your build PC
+release_keys/
+release/

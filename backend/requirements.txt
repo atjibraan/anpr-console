@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+fast-alpr[onnx]
+ultralytics
+opencv-python-headless
+pillow
+numpy
+cryptography
